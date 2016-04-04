@@ -1,6 +1,6 @@
 Welcome to the GeoLocation wiki!
 
-
+Sample output:
 
 IP ADDRESS: 72.192.130.116
 IP ADDRESS SOURCE: San Diego
